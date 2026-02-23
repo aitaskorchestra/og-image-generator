@@ -1,0 +1,13 @@
+{
+  "name": "og-image-generator",
+  "version": "1.0.0",
+  "description": "Generate dynamic Open Graph images using GrabShot API",
+  "main": "generate.js",
+  "scripts": {
+    "generate": "node generate.js",
+    "generate:all": "node scripts/generate-all.js"
+  },
+  "keywords": ["og-image", "open-graph", "social-media", "screenshot", "grabshot", "seo"],
+  "license": "MIT",
+  "dependencies": {}
+}
